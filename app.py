@@ -14,6 +14,12 @@ client = OpenAI(
 FIREBASE_URL = "https://nexusai-f797d-default-rtdb.firebaseio.com"
 
 
+
+
+@app.route("/")
+def home():
+    return "Meu app está funcionando!"
+
 def gerar_proximo_id(users_existentes):
   """Calcula o próximo ID no formato aa001 até zz999."""
   if not users_existentes:
