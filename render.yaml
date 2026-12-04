@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: api_nexus
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requeriments.txt
+    startCommand: gunicorn app:app
